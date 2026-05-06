@@ -1,4 +1,3 @@
-# Tile Actions
 DMT currently recognizes the following action keys:
 
 ## Map-Related Actions
