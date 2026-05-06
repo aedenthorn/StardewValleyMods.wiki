@@ -1,4 +1,3 @@
-# Animations
 This document goes over everything you need to know to create animations using DMT.
 
 ## Basics
