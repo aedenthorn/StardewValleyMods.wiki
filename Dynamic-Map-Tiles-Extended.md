@@ -120,12 +120,12 @@ A comma (',') delimited string of the id of the tilesheet (must be unique), and 
 
 
 ## DMT/animation
-Animations are such complex objects (even with the new format), that they deserve their own file, which you can find [here](animations.md).
+Animations are such complex objects (even with the new format), that they deserve their own file, which you can find [here](Dynamic-Map-Tiles-Extended-Animations).
 
 
 
 ## DMT/animationOff
-Animations are such complex objects (even with the new format), that they deserve their own file, which you can find [here](animations.md).
+Animations are such complex objects (even with the new format), that they deserve their own file, which you can find [here](Dynamic-Map-Tiles-Extended-Animations).
 
 
 
