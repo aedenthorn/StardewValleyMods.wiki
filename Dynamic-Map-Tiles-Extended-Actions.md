@@ -1,4 +1,12 @@
-DMT currently recognizes the following action keys:
+Actions are (mostly) things that happen when a trigger is triggered.
+
+When adding map properties directly (as opposed to adding a field to the DMT dictionary), the format of the map property key should be:
+
+DMT/{ActionName}{_Once/Swap}{TriggerName}
+
+Once and Swap are optional.
+
+DMT currently recognizes the following action keys (triggers are listed [here](https://github.com/aedenthorn/StardewValleyMods/wiki/Dynamic-Map-Tiles-Extended-Triggers)):
 
 ## Map-Related Actions
 
