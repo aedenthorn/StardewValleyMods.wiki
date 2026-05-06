@@ -6,7 +6,7 @@ When adding map properties directly (as opposed to adding a field to the DMT dic
 
 Once and Swap are optional.
 
-Here's a list of available triggers (Actions are listed [text](Dynamic-Map-Tiles-Extended-Actions)):
+Here's a list of available triggers (Actions are listed [here](Dynamic-Map-Tiles-Extended-Actions)):
 
 ## Load
  A trigger without a condition (exclusive to EditData, and the player must enter another map to initiate the trigger.)
