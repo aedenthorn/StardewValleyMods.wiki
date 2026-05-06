@@ -1,8 +1,6 @@
 # Animations
 This document goes over everything you need to know to create animations using DMT.
 
-^You still have a chance to run.^
-
 * [Basics]()
 * [Format]()
 	* [Fields]()
