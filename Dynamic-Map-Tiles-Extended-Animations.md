@@ -1,11 +1,6 @@
 # Animations
 This document goes over everything you need to know to create animations using DMT.
 
-* [Basics]()
-* [Format]()
-	* [Fields]()
-* [Examples]()
-
 ## Basics
 
 Like all DMT actions, animations actions can be used by specifying their key, which in this case is **"DMT/animate"**.
