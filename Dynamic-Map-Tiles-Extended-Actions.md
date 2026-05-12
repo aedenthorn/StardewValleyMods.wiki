@@ -153,7 +153,7 @@ Multiple changes can be triggered using pipes to separate ('|').
 
 ### Example
 "DMT/appearance_On": "hairstyle,1"  
-"DMT/appearance_Off": "hairstyle,2|haircolor,#000000|"
+"DMT/appearance_Off": "hairstyle,2|haircolor,#000000"
 
 
 
