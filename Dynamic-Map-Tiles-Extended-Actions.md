@@ -25,6 +25,7 @@ DMT currently recognizes the following action keys (triggers are listed [here](h
 ## Player-Related Actions
 
 - [DMT/addQuest](#DMTaddQuest)
+- [DMT/appearance](#DMTappearance)
 - [DMT/buff](#DMTbuff)
 - [DMT/emote](#DMTemote)
 - [DMT/friends](#DMTfriends)
@@ -133,6 +134,25 @@ Animations are such complex objects (even with the new format), that they deserv
 
 ## DMT/animationOff
 Animations are such complex objects (even with the new format), that they deserve their own file, which you can find [here](Dynamic-Map-Tiles-Extended-Animations).
+
+
+## DMT/appearance
+Changes various aspects of the triggering farmer's appearance. 
+
+### Accepted Value
+Changes take a comma-separated pair: {type},{value}. Types can include:
+
+- hairstyle (number value)
+- haircolor (#FFFFFF color value)
+- eyecolor  (#FFFFFF color value)
+- accessory (number value)
+- skincolor (number value)
+
+Multiple changes can be triggered using pipes to separate ('|').
+
+### Example
+"DMT/appearance_On": "hairstyle,1"  
+"DMT/appearance_Off": "hairstyle,2|haircolor,#000000|"
 
 
 
