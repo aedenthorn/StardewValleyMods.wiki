@@ -1,3 +1,4 @@
+DMT currently recognizes the following triggers (actions are listed [here](https://github.com/aedenthorn/StardewValleyMods/wiki/Dynamic-Map-Tiles-Extended-Actions)):
 
 - [Action](#Action) - Triggers when the player acts on a tile. 
 - [CropHarvest](#CropHarvest) - Triggers when a crop, flower, or forage-crop has been harvested. 
