@@ -1,3 +1,11 @@
+Triggers are (mostly) events that trigger an action.
+
+When adding map properties directly (as opposed to adding a field to the DMT dictionary), the format of the map property key should be:
+
+DMT/{ActionName}{_Once/Swap}{TriggerName}
+
+Once and Swap are optional.
+
 DMT currently recognizes the following triggers (actions are listed [here](https://github.com/aedenthorn/StardewValleyMods/wiki/Dynamic-Map-Tiles-Extended-Actions)):
 
 - [Action](#Action) - Triggers when the player acts on a tile. 
