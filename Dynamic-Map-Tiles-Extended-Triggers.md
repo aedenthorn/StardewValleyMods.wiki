@@ -1,4 +1,22 @@
 
+- [#Load](Load) - Triggers when the map is first loaded.
+- [#Action](Action) - Triggers when the player acts on a tile. 
+- [#On](On) - Triggers when the player steps on a tile.
+- [#Off](Off) - Triggers when the player steps off a tile.
+- [#Enter](Enter) - Triggers when the player enters a location.
+- [#Push](Push) - Triggers when a tile is pushed.
+- [#Pushed](Pushed) - Triggers when a tile is done being pushed.
+- [#Explode](Explode) - Triggers when the tile is within the blast radius of an explosion. 
+- [#Tool](Tool) - Triggers when a certain tool is used on a tile
+- [#Item](Item) - Triggers when the player is holding a specified item when they interact with the tile.
+- [#Talk](Talk) - Triggers when the player talks to an NPC.
+- [#MonsterSlain](MonsterSlain) - Triggers when the player slays a monster.
+- [#ObjectPlaced](ObjectPlaced) - Triggers when a specified item is placed. 
+- [#ObjectClicked](ObjectClicked) - Triggers when a specified item has finished producing an item, and the produced item is collected.﻿ 
+- [#ObjectRemoved](ObjectRemoved) - Triggers when a specified item that can be removed using a tool is removed.
+- [#CropHarvest](CropHarvest) - Triggers when a crop, flower, or forage-crop has been harvested. 
+- [#CropPlanted](CropPlanted) - Triggers when a crop, flower, or forage-crop has been planted. 
+
 ## Action
  A trigger for when the player acts on a tile. 
 
