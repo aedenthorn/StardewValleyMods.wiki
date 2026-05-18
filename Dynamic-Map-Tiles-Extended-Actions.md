@@ -149,6 +149,8 @@ A list of character types separated by pipes ('|'). Possibe character types incl
 
 and all specific monster types. Note that character types will also check subtypes, so Character will check every character type, NPC will check NPCs and any NPC subtypes (like Pet, Monster, etc).
 
+Note that this doesn't work on flying monsters.
+
 ### Example
 "DMT/barrier": "GreenSlime|Farmer|Pet"
 
