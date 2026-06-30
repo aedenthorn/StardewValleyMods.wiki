@@ -72,6 +72,7 @@ DMT currently recognizes the following action keys (triggers are listed [here](h
 - [DMT/modData](#DMTmodData)
 - [DMT/monster](#DMTmonster)
 - [DMT/object](#DMTobject)
+- [DMT/terrainFeature](#DMTterrainFeature)
 
 ## Crop Actions
 
@@ -688,11 +689,13 @@ The quest ID you wish to remove.
 Set crop for one or more hoe dirt when triggered.
 
 ### Accepted Values
-A string in the format x,y=SeedId,GrowthPhase. To change multiple values at once repeat this pattern separated by bars ('|')
+A string in the format x,y,SeedId,GrowthPhase. To change multiple values at once repeat this pattern separated by bars ('|')
+
+**Note** If a hoe dirt is not found at the coordinates, 
 
 **Note** GrowthPhase can be omitted to just plant a seed, or set to -1 to fully grow the crop.
 
-**Note** Existing crops will be replaced. If GrowthPhase is omitted, the old crop's growth progress will be transferred.
+**Note** Existing crops will be replaced.
 
 ### Example
 "DMT/setCrop_On": "64,19=433,1"
@@ -777,6 +780,21 @@ a number value in string form specifying the amount of stamina restored/taken.
 
 
 
+## DMT/take
+Take a specified item (or money) from the player.
+
+### Accepted Values
+* A string beginning with "Money/" followed by the amount of money to be added.
+* A single qualified item id.
+* A comma (',') delimited string with: the qualified item id, the stack size, (optional) the quality; In that order.
+
+### Example
+"DMT/take_Once_Enter": "Money/500"  
+"DMT/take_Talk(Piere)": "(O)MindMeltMax.YouWishThisExisted/DiscountCoupon"  
+"DMT/take_Talk(Abigail)": "(O)66,5"
+
+
+
 ## DMT/teleport
 Teleport the player to a specified pixel coordinate.
 
@@ -797,20 +815,22 @@ A comma (',') delimited string with the X and Y tile coordinates.
 ### Example
 "DMT/teleportTile_Off": "6,13"
 
-
-
-## DMT/take
-Take a specified item (or money) from the player.
+## DMT/terrainFeature
+Spawn terrain features at given tiles.
 
 ### Accepted Values
-* A string beginning with "Money/" followed by the amount of money to be added.
-* A single qualified item id.
-* A comma (',') delimited string with: the qualified item id, the stack size, (optional) the quality; In that order.
+Each terrain feature to be spawned should be a comma-separated list of fields. Multiple terrain features can be spawn using a pipe ('|').
+
+Fields are:
+
+- X coordinate of the tile to spawn the terrain feature on
+- Y coordinate of the tile to spawn the terrain feature on
+- type of terrain feature to spawn (one of Tree, FruitTree, Grass, HoeDirt)
+- (optional) type of Grass, Tree, or Fruit Tree
+- (optional) number of grass weeds, Tree or Fruit Tree growth stage
 
 ### Example
-"DMT/take_Once_Enter": "Money/500"  
-"DMT/take_Talk(Piere)": "(O)MindMeltMax.YouWishThisExisted/DiscountCoupon"  
-"DMT/take_Talk(Abigail)": "(O)66,5"
+"DMT/terrainFeature_Load": "5,6,HoeDirt|10,6,Tree,1,5"
 
 
 
