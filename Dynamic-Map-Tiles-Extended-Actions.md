@@ -698,7 +698,7 @@ A string in the format x,y,SeedId,GrowthPhase. To change multiple values at once
 **Note** Existing crops will be replaced.
 
 ### Example
-"DMT/setCrop_On": "64,19=433,1"
+"DMT/setCrop_On": "64,19,433,1"
 
 
 
