@@ -126,21 +126,15 @@ Add a tilesheet to the current map.
 ### Accepted Value
 A comma (',') delimited string of the id of the tilesheet (must be unique), and the path to the tilesheet image (tilesheet image can be loaded). 
 
-{
-
- "LogName": "My Custom Tilesheet Load",
-
- "Action": "Load",
-
- "Target": "Maps/z_MyUniqueTilesheet",
-
- "FromFile": "assets/z_MyUniqueTilesheet.png"
-
+{  
+"LogName": "My Custom Tilesheet Load",  
+"Action": "Load",  
+"Target": "Maps/z_MyUniqueTilesheet",  
+"FromFile": "assets/z_MyUniqueTilesheet.png"  
 },
 
 ### Example
-"DMT/addTilesheet_Enter": "{{ModId}}_MyTilesheetId1,TileSheets/furniture",
-
+"DMT/addTilesheet_Enter": "{{ModId}}_MyTilesheetId1,TileSheets/furniture",  
 "DMT/addTilesheet_Load": "{{ModId}}_MyTilesheetId2,Maps/z_MyUniqueTilesheet",
  "DMT/changeMultipleIndex_Item((O)390)": "Front 59 24={{ModId}}_MyTilesheetId2/0"
 
