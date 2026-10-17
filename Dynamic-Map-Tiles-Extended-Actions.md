@@ -59,6 +59,7 @@ DMT currently recognizes the following action keys (triggers are listed [here](h
 
 - [DMT/animation](#DMTanimation)
 - [DMT/animationOff](#DMTanimationOff)
+- [DMT/letter](#DMTletter)
 - [DMT/message](#DMTmessage)
 - [DMT/music](#DMTmusic)
 - [DMT/sound](#DMTsound)
@@ -468,6 +469,24 @@ A string a pair of x and y tile coordinates separated by a comma (','). To chang
 
 
 
+
+## DMT/letter
+Show a mail letter from Data/mail.
+
+### Accepted Values
+Two fields separated by pipes ('|'):
+
+Fields are:
+
+- the mail key
+- whether the letter should behave as if it was opened from the collections menu (true or false)
+
+### Example
+"DMT/letter_MonsterSlain": "MindMeltMax.EndlessDungeon/TotallyTheLastOne|true"
+
+
+
+
 ## DMT/mail
 Add a mail flag from the player if they don't have it yet.
 
@@ -862,6 +881,20 @@ Two ids of makeover outfits for each gender, separated with a pipe '|'.
 
 ### Example
 "DMT/transmogGendered_Once_On": "Beanie_SkullShirt_FarmerPants|Beanie_ClassyTop_Dress"
+
+
+
+## DMT/triggerAction
+Trigger a [Trigger Action](https://stardewvalleywiki.com/Modding:Trigger_actions).
+
+### Accepted Value
+The trigger action ID, and optionally text parameters separated with a pipe '|'.
+
+### Example
+"DMT/triggerAction_Once_Enter": "SomeTriggerAction"
+"DMT/triggerAction_Once_Enter": "SomeTriggerAction|Parameter1|Parameter2"
+
+
 
 
 
