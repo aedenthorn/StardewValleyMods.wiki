@@ -74,6 +74,7 @@ DMT currently recognizes the following action keys (triggers are listed [here](h
 - [DMT/monster](#DMTmonster)
 - [DMT/object](#DMTobject)
 - [DMT/terrainFeature](#DMTterrainFeature)
+- [DMT/triggerAction](#DMTtriggerAction)
 
 ## Crop Actions
 
