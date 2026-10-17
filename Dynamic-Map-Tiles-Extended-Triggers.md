@@ -11,11 +11,13 @@ DMT currently recognizes the following triggers (actions are listed [here](https
 - [Action](#Action) - Triggers when the player acts on a tile. 
 - [CropHarvest](#CropHarvest) - Triggers when a crop, flower, or forage-crop has been harvested. 
 - [CropPlanted](#CropPlanted) - Triggers when a crop, flower, or forage-crop has been planted.
+- [Dismount](#Dismount) - Triggers when the player dismounts from a horse.
 - [Enter](#Enter) - Triggers when the player enters a location.
 - [Explode](#Explode) - Triggers when the tile is within the blast radius of an explosion. 
 - [Item](#Item) - Triggers when the player is holding a specified item when they interact with the tile.
 - [Load](#Load) - Triggers when the map is first loaded.
 - [MonsterSlain](#MonsterSlain) - Triggers when the player slays a monster.
+- [Mount](#Mount) - Triggers when the player mounts onto a horse.
 - [ObjectClicked](#ObjectClicked) - Triggers when a specified item has finished producing an item, and the produced item is collected.﻿ 
 - [ObjectPlaced](#ObjectPlaced) - Triggers when a specified item is placed. 
 - [ObjectRemoved](#ObjectRemoved) - Triggers when a specified item that can be removed using a tool is removed.
@@ -39,6 +41,13 @@ Also: CropPlanted({unqualified seed/crop item ID or name})
 
  A trigger for when a crop, flower, or forage-crop has been planted. For example, parsnip seeds would be CropPlanted(472) and parsnip would be CropPlanted(24).  
 
+## Dismount
+Also: Dismount({mount name})
+
+ A trigger for when the player dismounts from a horse. 
+
+Example: "DMT/explosion_Dismount" or "DMT/explosion_Dismount(Horse)"
+
 ## Enter
  A trigger for when the player enters a location.
 
@@ -56,6 +65,13 @@ Possible quality values: 0 (normal), 1 (silver), 2 (gold), 3 (iridium). The qual
 
 ## Load
  A trigger without a condition (exclusive to EditData, and the player must enter another map to initiate the trigger.)
+
+## Mount
+Also: Mount({mount name})
+
+ A trigger for when the player mounts onto a horse. 
+
+Example: "DMT/explosion_Mount" or "DMT/explosion_Mount(Horse)"
 
 ## MonsterSlain
 Also: MonsterSlain({target monster's internal name})
