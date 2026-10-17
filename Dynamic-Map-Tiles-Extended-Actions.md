@@ -892,7 +892,7 @@ Trigger a [Trigger Action](https://stardewvalleywiki.com/Modding:Trigger_actions
 The trigger action ID, and optionally text parameters separated with a pipe '|'.
 
 ### Example
-"DMT/triggerAction_Once_Enter": "SomeTriggerAction"
+"DMT/triggerAction_Once_Enter": "SomeTriggerAction"  
 "DMT/triggerAction_Once_Enter": "SomeTriggerAction|Parameter1|Parameter2"
 
 
@@ -915,7 +915,7 @@ Give a farmer a makeover outfit from "Data/MakeoverOutfits" based on their gende
 Two ids of makeover outfits for each gender, separated with a pipe '|'.
 
 ### Example
-"DMT/wardrobeGendered_Swap_On": "Beanie_SkullShirt_FarmerPants|Beanie_ClassyTop_Dress"
+"DMT/wardrobeGendered_Swap_On": "Beanie_SkullShirt_FarmerPants|Beanie_ClassyTop_Dress"  
 "SwapDMT/wardrobeGendered_Swap_On": "None_GraySuit_FarmerPants|LogoCap_SugarShirt_Skirt"
 
 
