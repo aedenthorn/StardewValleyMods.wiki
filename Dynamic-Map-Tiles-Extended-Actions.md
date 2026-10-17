@@ -897,8 +897,6 @@ The trigger action ID, and optionally text parameters separated with a pipe '|'.
 
 
 
-
-
 ## DMT/wardrobe
 Give a farmer a makeover outfit from "Data/MakeoverOutfits" if they have the required items in their inventory. Currently worn clothing will be returned to the player inventory or lost & found.
 
