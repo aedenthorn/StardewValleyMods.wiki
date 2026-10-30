@@ -318,7 +318,7 @@ Fields split by pipes ('|'):
 * The event id to add to the player's seen events.
 
 ### Example
-"DMT/event_Once_Enter": "MindMeltMax.WeirdEvents|GoopAliens|goopAlienLanding"
+"DMT/event_Once_Enter": "Data/Events/Town|{{ModId}}_MyCustomEvent|{{ModId}}_PerhapsAnotherEvent"
 
 
 ## DMT/eventString
@@ -330,7 +330,7 @@ Fields split by pipes ('|'):
 * The event id to add to the player's seen events.
 
 ### Example
-"DMT/eventString_Once_Enter": "jaunty/13 17/farmer 13 19 0/end|goopAlienLanding"
+"DMT/eventString_Once_Enter": "jaunty/13 17/farmer 13 19 0/end|{{ModId}}_PerhapsAnotherEvent"
 
 
 
@@ -363,7 +363,7 @@ A comma (',') delimited string with multiple options to use when triggering the 
 * Whether to destroy objects
 * The sound of the explosion - defaults to "explosion"
 
-**Note** all values are technically optional, and any one can be ommited by just leaving the value blank (see examples below).
+**Note** all values are technically optional, and any one can be omitted by just leaving the value blank (see examples below).
 
 ### Example
 "DMT/explosion_MonsterSlain(Mummy)": "7,15,3,,,,thunder"  
